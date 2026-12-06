@@ -4,7 +4,7 @@
 **Lớp:** CNTT 18-08  
 **Mã sinh viên:** 1871020038  
 **Dữ liệu:** transactions_demo.csv / online_retail.csv  
-**Link mã nguồn (nếu có):** ...
+**Link mã nguồn (nếu có):** https://github.com/Duyadag194/FIT4112.git
 
 ## 1. Làm sạch và tạo giỏ hàng
 - Số dòng trước/sau làm sạch: 152 / 149
